@@ -230,3 +230,16 @@ The latent space was evaluated using two UMAP distance metrics:
   <img src="images/sae/umap/umap_cosine.png" width="49%" alt="UMAP Cosine Metric">
   <img src="images/sae/umap/umap_eucl.png" width="49%" alt="UMAP Euclidean Metric">
 </p>
+
+
+#### Specific Neuron Activation
+A null activation is processed (`z=0`) to generate a base image. Afterwards, the nth neuron is artificially activated, giving it a high value over every other neuron and generating a different image. At last, a delta is generated between the base image and the one generated with the activation. By looking at the generated delta it is easy to see the pattern of the activated neuron, having calid colors in the activated areas and cold colors in the inactive ones. Some examples of different patterns can be appreciated below:
+
+
+<p align="center">
+  <img src="images/sae/features/four.png" width="49%" alt="UMAP Cosine Metric">
+  <img src="images/sae/features/negative.png" width="49%" alt="UMAP Cosine Metric">
+  <img src="images/sae/features/two.png" width="49%" alt="UMAP Cosine Metric">
+  <img src="images/sae/features/zero.png" width="49%" alt="UMAP Cosine Metric">
+</p>
+
